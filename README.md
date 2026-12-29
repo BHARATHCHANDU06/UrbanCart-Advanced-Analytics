@@ -50,26 +50,30 @@ The project includes an interactive dashboard with:
 - Payment Mode Chart
 - Order Status Chart
 - City-wise Slicer
-  ## Dashboard Preview
+  
+## Dashboard Preview
 
-![UrbanCart Sales Dashboard](./Screenshots/Dashboard.png)
+[Watch Dashboard Demo](./Dashboard.mp4)
+
+## Power Query Analysis
+
+![Power Query](./power_query.png)
 
 ## Pivot Analysis
 
-![Pivot Analysis](./Screenshots/Pivot_Analysis.png)
+![Pivot Analysis](./pivot_analysis.png)
 
 ## Formula Analysis
 
-![Formula Analysis](./Screenshots/Formula_Analysis.png)
+![Formula Analysis](./formula_analysis.png)
 
 ## Lookup Analysis
 
-![Lookup Analysis](./Screenshots/Lookup_Analysis.png)
+![Lookup Analysis](./lookup_analysis.png)
 
 ## Master Data
 
-![Master Data](./Screenshots/Master_Data.png)
-
+![Master Data](./Master_Data.png)
 ## Project File
 `UrbanCart_Advanced_Analytics.xlsx`
 
